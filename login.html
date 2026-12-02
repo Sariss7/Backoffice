@@ -44,7 +44,7 @@
         <h1 id="titulo-login">Bienvenido de vuelta</h1>
         <p class="ficha__intro">Inicia sesión para ver y organizar tus proyectos</p>
 
-        <form class="formulario" id="formulario-login" method="post">
+        <form class="formulario" id="formulario-login">
           <div class="campo">
             <label for="correo">Correo electrónico</label>
             <input type="email" id="correo" name="email" placeholder="nombre@correo.com" autocomplete="email" required>
@@ -55,6 +55,8 @@
             <input type="password" id="contrasena" name="password" placeholder="Tu contraseña" minlength="8" autocomplete="current-password" required>
           </div>
 
+          <p class="mensaje" id="mensaje" role="alert"></p>
+
           <button type="submit" class="boton">Iniciar sesión</button>
         </form>
 
@@ -62,6 +64,8 @@
       </section>
     </main>
   </div>
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
 </body>
 
 </html>

@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=login.html">
   <title>Inicio</title>
+  <script src="js/session.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -17,19 +17,99 @@
   <header class="encabezado">
     <p class="marca">Backoffice</p>
     <nav aria-label="Principal">
-      <a href="login.html">Cerrar sesión</a>
+      <a href="login.html" id="cerrar-sesion">Cerrar sesión</a>
     </nav>
   </header>
 
   <main class="inicio">
-    <p class="ficha__etiqueta">Inicio</p>
-    <h1>Tus proyectos</h1>
-    <p class="inicio__texto">Aquí aparecerán los proyectos que vayas registrando con el tiempo</p>
+    <section class="bienvenida" aria-labelledby="titulo-inicio">
+      <div class="bienvenida__texto">
+        <p class="ficha__etiqueta">Inicio</p>
+        <h1 id="titulo-inicio">Tus proyectos</h1>
+        <p>Aquí aparecerán los proyectos que vayas registrando con el tiempo</p>
+      </div>
 
-    <div class="inicio__vacio">
-      <p>Todavía no hay proyectos registrados.</p>
-    </div>
+      <div class="bienvenida__resumen">
+        <p class="bienvenida__numero">1</p>
+        <p>proyecto registrado</p>
+      </div>
+    </section>
+
+    <section class="proyectos" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos">Proyectos registrados</h2>
+
+      <ul class="proyectos__lista" id="lista-proyectos">
+        <li class="proyecto">
+          <div class="proyecto__portada">
+            <h3 class="proyecto__titulo">Página de recetas</h3>
+            <ul class="proyecto__tecnologias">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="proyecto__cuerpo">
+            <p class="proyecto__descripcion">Sitio web para guardar y compartir recetas de cocina.</p>
+            <a class="proyecto__enlace" href="https://github.com" target="_blank" rel="noopener">Ver repositorio</a>
+          </div>
+
+          <div class="proyecto__acciones">
+            <button type="button" class="accion boton-actualizar">Actualizar</button>
+            <button type="button" class="accion accion--eliminar boton-eliminar">Eliminar</button>
+          </div>
+        </li>
+
+        <li>
+          <button type="button" class="proyecto-nuevo" id="boton-agregar">
+            <span class="proyecto-nuevo__signo">+</span>
+            Agregar proyecto
+          </button>
+        </li>
+      </ul>
+    </section>
   </main>
+
+  <dialog class="ventana" id="ventana-proyecto" aria-labelledby="titulo-formulario">
+    <div class="ventana__encabezado">
+      <h2 id="titulo-formulario">Nuevo proyecto</h2>
+    </div>
+
+    <form class="ventana__formulario" id="formulario-proyecto">
+      <div class="campo">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" name="title" placeholder="Ej. Página de recetas" required>
+      </div>
+
+      <div class="campo">
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" name="description" rows="3" placeholder="¿De qué trata tu proyecto?" required></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="tecnologias">Tecnologías</label>
+        <input type="text" id="tecnologias" name="technologies" placeholder="HTML, CSS, JavaScript">
+      </div>
+
+      <div class="campo">
+        <label for="repositorio">Repositorio</label>
+        <input type="url" id="repositorio" name="repository" placeholder="https://github.com/usuario/proyecto">
+      </div>
+
+      <div class="campo">
+        <label for="imagenes">Imágenes</label>
+        <input type="text" id="imagenes" name="images" placeholder="Enlaces separados por coma">
+      </div>
+
+      <div class="ventana__botones">
+        <button type="button" class="boton boton--secundario" id="boton-cancelar">Cancelar</button>
+        <button type="submit" class="boton">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/api.js"></script>
+  <script src="js/home.js"></script>
 </body>
 
 </html>

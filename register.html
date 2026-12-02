@@ -44,7 +44,7 @@
         <h1 id="titulo-registro">Crea tu cuenta</h1>
         <p class="ficha__intro">Llena tus datos para comenzar a organizar tus proyectos</p>
 
-        <form class="formulario" id="formulario-registro" method="post">
+        <form class="formulario" id="formulario-registro">
           <div class="campo">
             <label for="nombre">Nombre completo</label>
             <input type="text" id="nombre" name="name" placeholder="Ej. Ammi Sarai Rincón Aldaco" minlength="6" autocomplete="name" required>
@@ -71,7 +71,9 @@
               <input type="password" id="confirmar-contrasena" name="confirmPassword" placeholder="Repite tu contraseña" minlength="8" autocomplete="new-password" required>
             </div>
           </div>
-          
+
+          <p class="mensaje" id="mensaje" role="alert"></p>
+
           <button type="submit" class="boton">Crear cuenta</button>
         </form>
 
@@ -79,6 +81,8 @@
       </section>
     </main>
   </div>
+  <script src="js/api.js"></script>
+  <script src="js/register.js"></script>
 </body>
 
 </html>
