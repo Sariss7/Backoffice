@@ -30,36 +30,16 @@
       </div>
 
       <div class="bienvenida__resumen">
-        <p class="bienvenida__numero">1</p>
-        <p>proyecto registrado</p>
+        <p class="bienvenida__numero" id="total-proyectos">0</p>
+        <p id="texto-total">proyectos registrados</p>
       </div>
     </section>
 
     <section class="proyectos" aria-labelledby="titulo-proyectos">
       <h2 id="titulo-proyectos">Proyectos registrados</h2>
+      <p class="proyectos__estado" id="estado-proyectos">Cargando proyectos...</p>
 
       <ul class="proyectos__lista" id="lista-proyectos">
-        <li class="proyecto">
-          <div class="proyecto__portada">
-            <h3 class="proyecto__titulo">Página de recetas</h3>
-            <ul class="proyecto__tecnologias">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-          </div>
-
-          <div class="proyecto__cuerpo">
-            <p class="proyecto__descripcion">Sitio web para guardar y compartir recetas de cocina.</p>
-            <a class="proyecto__enlace" href="https://github.com" target="_blank" rel="noopener">Ver repositorio</a>
-          </div>
-
-          <div class="proyecto__acciones">
-            <button type="button" class="accion boton-actualizar">Actualizar</button>
-            <button type="button" class="accion accion--eliminar boton-eliminar">Eliminar</button>
-          </div>
-        </li>
-
         <li>
           <button type="button" class="proyecto-nuevo" id="boton-agregar">
             <span class="proyecto-nuevo__signo">+</span>
@@ -101,12 +81,50 @@
         <input type="text" id="imagenes" name="images" placeholder="Enlaces separados por coma">
       </div>
 
+      <p class="mensaje" id="mensaje-formulario" role="alert"></p>
+
       <div class="ventana__botones">
         <button type="button" class="boton boton--secundario" id="boton-cancelar">Cancelar</button>
-        <button type="submit" class="boton">Guardar</button>
+        <button type="submit" class="boton" id="boton-guardar">Guardar</button>
       </div>
     </form>
   </dialog>
+
+  <dialog class="ventana ventana--eliminar" id="ventana-eliminar" aria-labelledby="titulo-eliminar">
+    <div class="ventana__encabezado">
+      <h2 id="titulo-eliminar">Eliminar proyecto</h2>
+    </div>
+
+    <div class="ventana__contenido">
+      <p>¿Seguro que quieres eliminar <strong id="nombre-eliminar"></strong>? Esta acción no se puede deshacer.</p>
+      <p class="mensaje" id="mensaje-eliminar" role="alert"></p>
+
+      <div class="ventana__botones">
+        <button type="button" class="boton boton--secundario" id="boton-cancelar-eliminar">Cancelar</button>
+        <button type="button" class="boton boton--peligro" id="boton-confirmar-eliminar">Eliminar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="plantilla-proyecto">
+    <li class="proyecto">
+      <div class="proyecto__portada">
+        <h3 class="proyecto__titulo"></h3>
+        <ul class="proyecto__tecnologias"></ul>
+      </div>
+
+      <div class="proyecto__cuerpo">
+        <p class="proyecto__descripcion"></p>
+        <div class="proyecto__imagenes"></div>
+        <a class="proyecto__enlace" target="_blank" rel="noopener">Ver repositorio</a>
+      </div>
+
+      <div class="proyecto__acciones">
+        <button type="button" class="accion boton-actualizar">Actualizar</button>
+        <button type="button" class="accion accion--eliminar boton-eliminar">Eliminar</button>
+      </div>
+    </li>
+  </template>
 
   <script src="js/api.js"></script>
   <script src="js/home.js"></script>
