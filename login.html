@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+  <div class="acceso">
+    <aside class="acceso__panel">
+      <p class="marca">Backoffice</p>
+
+      <div class="acceso__mensaje">
+        <h2>Cada proyecto cuenta una parte de tu historia</h2>
+        <p>Guarda lo que vas construyendo y míralo crecer con el tiempo.</p>
+      </div>
+
+      <ol class="linea-tiempo">
+        <li>
+          <span class="linea-tiempo__fecha">Ene</span>
+          <span class="linea-tiempo__texto">Primer sitio web</span>
+        </li>
+        <li>
+          <span class="linea-tiempo__fecha">Jun</span>
+          <span class="linea-tiempo__texto">App de tareas</span>
+        </li>
+        <li class="linea-tiempo__actual">
+          <span class="linea-tiempo__fecha">Hoy</span>
+          <span class="linea-tiempo__texto">Tu siguiente proyecto</span>
+        </li>
+      </ol>
+    </aside>
+
+    <main class="acceso__contenido">
+      <section class="ficha" aria-labelledby="titulo-login">
+        <p class="ficha__etiqueta">Acceso</p>
+        <h1 id="titulo-login">Bienvenido de vuelta</h1>
+        <p class="ficha__intro">Inicia sesión para ver y organizar tus proyectos</p>
+
+        <form class="formulario" id="formulario-login" method="post">
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="email" placeholder="nombre@correo.com" autocomplete="email" required>
+          </div>
+
+          <div class="campo">
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" name="password" placeholder="Tu contraseña" minlength="8" autocomplete="current-password" required>
+          </div>
+
+          <button type="submit" class="boton">Iniciar sesión</button>
+        </form>
+
+        <p class="ficha__pie">¿No tienes cuenta? <a href="register.html">Regístrate aquí</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear cuenta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+  <div class="acceso">
+    <aside class="acceso__panel">
+      <p class="marca">Backoffice</p>
+
+      <div class="acceso__mensaje">
+        <h2>Empieza a registrar tu camino</h2>
+        <p>Crea tu cuenta y ten en un solo lugar todos los proyectos que vayas realizando.</p>
+      </div>
+
+      <ol class="linea-tiempo">
+        <li>
+          <span class="linea-tiempo__fecha">Paso 1</span>
+          <span class="linea-tiempo__texto">Crea tu cuenta</span>
+        </li>
+        <li>
+          <span class="linea-tiempo__fecha">Paso 2</span>
+          <span class="linea-tiempo__texto">Agrega tus proyectos</span>
+        </li>
+        <li class="linea-tiempo__actual">
+          <span class="linea-tiempo__fecha">Paso 3</span>
+          <span class="linea-tiempo__texto">Mira tu avance</span>
+        </li>
+      </ol>
+    </aside>
+
+    <main class="acceso__contenido">
+      <section class="ficha" aria-labelledby="titulo-registro">
+        <p class="ficha__etiqueta">Registro</p>
+        <h1 id="titulo-registro">Crea tu cuenta</h1>
+        <p class="ficha__intro">Llena tus datos para comenzar a organizar tus proyectos</p>
+
+        <form class="formulario" id="formulario-registro" method="post">
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="name" placeholder="Ej. Ammi Sarai Rincón Aldaco" minlength="6" autocomplete="name" required>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="email" placeholder="nombre@correo.com" autocomplete="email" required>
+          </div>
+
+          <div class="campo">
+            <label for="id-itson">ID de ITSON</label>
+            <input type="text" id="id-itson" name="itsonId" placeholder="Ej. 268575" minlength="6" maxlength="6" pattern="[0-9]{6}" inputmode="numeric" title="Debe tener 6 números" required>
+          </div>
+
+          <div class="formulario__fila">
+            <div class="campo">
+              <label for="contrasena">Contraseña</label>
+              <input type="password" id="contrasena" name="password" placeholder="Mínimo 8 caracteres" minlength="8" autocomplete="new-password" required>
+            </div>
+
+            <div class="campo">
+              <label for="confirmar-contrasena">Confirmar contraseña</label>
+              <input type="password" id="confirmar-contrasena" name="confirmPassword" placeholder="Repite tu contraseña" minlength="8" autocomplete="new-password" required>
+            </div>
+          </div>
+          
+          <button type="submit" class="boton">Crear cuenta</button>
+        </form>
+
+        <p class="ficha__pie">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>

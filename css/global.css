@@ -1,0 +1,76 @@
+:root {
+  --color-fondo: #f6f1e7;
+  --color-papel: #fffdf8;
+  --color-verde: #1f3d36;
+  --color-verde-claro: #2e5a4f;
+  --color-terracota: #d2603a;
+  --color-terracota-oscuro: #b04c2a;
+  --color-mostaza: #e6b54a;
+  --color-texto: #2b2b2b;
+  --color-texto-suave: #6b6459;
+  --color-borde: #ddd3c2;
+  --fuente-titulos: "Fraunces", Georgia, serif;
+  --fuente-texto: "Nunito Sans", "Segoe UI", Arial, sans-serif;
+  --radio: 12px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+h1,
+h2,
+p,
+ol {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--fuente-titulos);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--color-terracota);
+  font-weight: 700;
+}
+
+a:hover {
+  color: var(--color-terracota-oscuro);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-mostaza);
+  outline-offset: 2px;
+}
+
+.marca {
+  font-family: var(--fuente-titulos);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.ficha__etiqueta {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-verde);
+  background-color: #e6b54a40;
+  border-radius: 999px;
+}
